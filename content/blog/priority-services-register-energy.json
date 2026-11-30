@@ -1,0 +1,92 @@
+{
+  "updated": "2026-11-30",
+  "type": "post",
+  "slug": "blog/priority-services-register-energy",
+  "date": "2026-11-30",
+  "eyebrow": "Extra help",
+  "title": "Priority Services Register: Free Energy Help (UK)",
+  "description": "Who can join the Priority Services Register, what free extra help you get from energy suppliers and network operators in a power cut, and how to sign up.",
+  "h1": "Priority Services Register: who can join and how to sign up",
+  "intro": "If a power cut or gas problem would be harder for you to cope with, you can ask to go on the Priority Services Register. It is free, it is run by the companies that supply and deliver your energy, and many people who qualify have never heard of it. Here is who can join, what help you can ask for and how to register before winter bites.",
+  "cardText": "Free extra help in a power cut or gas outage: who qualifies, what you get and how to join.",
+  "image": {
+    "src": "https://images.unsplash.com/photo-1752852381113-7d93abc9d7ea",
+    "alt": "A loft space with insulation and skylights",
+    "credit": "Brett Jordan",
+    "creditUrl": "https://unsplash.com/@brett_jordan"
+  },
+  "keywords": [
+    "priority services register",
+    "priority services register energy",
+    "psr energy supplier",
+    "how to join priority services register",
+    "who is eligible for priority services register",
+    "extra help power cut",
+    "priority services register uk",
+    "vulnerable customer energy supplier",
+    "105 power cut number",
+    "medical equipment power cut help"
+  ],
+  "sections": [
+    {
+      "h2": "What is the Priority Services Register?",
+      "html": "<p>The Priority Services Register (PSR) is a list of customers who may need extra support. According to Ofgem, the energy regulator, <strong>both your energy supplier and your network operator</strong> (the company that runs the local wires and pipes) keep one. Help can be long-term or just for a short period, for example while you recover from an illness.</p><p>It is a free service across England, Scotland and Wales, according to the industry’s PSR website. In Northern Ireland, people are pointed to the Care Registers on nidirect instead.</p>"
+    },
+    {
+      "h2": "Who can join the Priority Services Register?",
+      "html": "<p>Ofgem lists these groups as able to join:</p><ul><li>people who have reached <strong>state pension age</strong></li><li>people who are pregnant or have young children</li><li>people who struggle with speaking or reading English</li><li>people with a <strong>disability or long-term condition</strong>, including mental health conditions, conditions affecting sight, hearing or sense of smell, and conditions that need medical equipment that runs on power</li><li>people whose circumstances have recently changed, such as recovering from an injury or a hospital stay, bereavement or losing a job</li></ul><p>You do not need to be on benefits, and you can ask even if you are not sure you qualify. Tell the company about your situation in as much detail as you can so it can match the help to you.</p>"
+    },
+    {
+      "h2": "What help can you get?",
+      "html": "<p>Ofgem says the help you can ask for includes:</p><ul><li>priority support in an emergency</li><li>advance notice of planned power cuts, where possible</li><li>an <strong>ID and password scheme</strong> so you can check that callers or visitors are genuine</li><li>a nominated person, such as a relative or carer, who can receive communications and bills</li><li>help moving a prepayment meter if you cannot safely reach it to top up</li><li>regular meter reading</li><li>bills and account information in large print or braille</li><li>help reconnecting your gas supply</li></ul><p>The PSR website adds that support can include alternative heating and cooking during a gas outage and, where a network operator offers it, help for people who rely on medical equipment. What you actually get depends on the company and your needs, so ask what is available rather than assuming.</p>"
+    },
+    {
+      "h2": "How to join: supplier and network operator",
+      "html": "<p>Ofgem’s advice is to contact your supplier or network operator directly, online, in writing or by phone; contact details are on your website or your bills. Two things catch people out:</p><ul><li><strong>Separate gas and electricity suppliers:</strong> Ofgem says to contact each one.</li><li><strong>Switching supplier:</strong> you need to join the new supplier’s register. Our <a href=\"/switch-energy-supplier/\">switching guide</a> covers the rest of the process, and it is worth asking about the PSR before you move.</li></ul><p>The industry website <a href=\"https://www.thepsr.co.uk\" rel=\"nofollow noopener\">thepsr.co.uk</a> lets you enter your postcode to find your network operators and starts the sign-up through your electricity provider, which then shares your details with gas and water providers, according to the site. If you are on an independent network, contact that network directly.</p>"
+    },
+    {
+      "h2": "What to do in a power cut",
+      "html": "<p>To report a power cut or get information, the PSR website lists <strong>105</strong> as the number to call. If you rely on medical equipment, make a simple plan now: know who to ring, keep a charged phone and any back-up battery the equipment maker recommends, and ask your clinic or the equipment supplier what to do if the power fails.</p><p>Being on the register is not a guarantee of a particular response time, so think of it as extra support rather than a safety net you can rely on alone.</p>"
+    },
+    {
+      "h2": "A short checklist before you call",
+      "html": "<ol><li>Write down your account numbers and, if you know them, your network operators (the PSR website finds them from your postcode).</li><li>List the needs you want recorded: medical equipment, mobility, sight or hearing, language, or a trusted contact.</li><li>Ask each company which services it offers and how it will confirm your details.</li><li>Ask for the ID and password scheme if you worry about doorstep callers.</li><li>Keep a note of the date you registered and who you spoke to, and re-check the details if you move home or switch supplier.</li></ol><p>Registering is not a one-off for every part of your energy supply, so a little care now makes sure the right company knows about you when something goes wrong.</p>"
+    },
+    {
+      "h2": "Other help with winter energy costs",
+      "html": "<p>The PSR helps with service problems, not with the price you pay. If money is the worry, see our guides to the <a href=\"/blog/warm-home-discount-2026-27/\">Warm Home Discount</a>, the <a href=\"/blog/winter-fuel-payment-2026-27/\">Winter Fuel Payment</a> and <a href=\"/blog/cant-pay-energy-bills-what-to-do/\">what to do if you can’t pay your energy bill</a>, or browse <a href=\"/energy-grants/\">energy grants and help</a>.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is the Priority Services Register free?",
+      "a": "Yes. The industry PSR website describes it as a free service in England, Scotland and Wales."
+    },
+    {
+      "q": "Do I have to join separately with my gas and electricity suppliers?",
+      "a": "Ofgem says that if you have separate gas and electricity suppliers you should contact each one. The PSR website says that if you register through your electricity provider, it shares your details with your gas and water providers. If in doubt, check with each company."
+    },
+    {
+      "q": "Will I stay on the register if I switch supplier?",
+      "a": "Ofgem says you will need to join your new supplier’s register when you switch, so ask the new supplier to add you as part of the switch."
+    },
+    {
+      "q": "What number do I ring for a power cut?",
+      "a": "The PSR website lists 105 for reporting a power cut and getting information."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ofgem: Join your supplier’s Priority Services Register",
+      "url": "https://www.ofgem.gov.uk/your-energy-supply/how-manage-your-energy-supply/join-your-suppliers-priority-services-register"
+    },
+    {
+      "title": "Priority Services Register (industry website)",
+      "url": "https://www.thepsr.co.uk"
+    }
+  ],
+  "related": [
+    "energy-grants",
+    "blog/cant-pay-energy-bills-what-to-do"
+  ]
+}
