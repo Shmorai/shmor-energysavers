@@ -1,0 +1,94 @@
+{
+  "updated": "2026-12-02",
+  "type": "post",
+  "slug": "blog/boiler-upgrade-scheme-heat-pump-grant",
+  "date": "2026-12-02",
+  "eyebrow": "Grants",
+  "title": "Boiler Upgrade Scheme: £7,500 Heat Pump Grant Guide",
+  "description": "How the Boiler Upgrade Scheme heat pump grant works in England and Wales: £7,500 amounts, who is eligible, how to apply and the March 2027 oil and LPG extra.",
+  "h1": "Boiler Upgrade Scheme: how the £7,500 heat pump grant works",
+  "intro": "The Boiler Upgrade Scheme (BUS) takes money off the cost of replacing a fossil fuel heating system with a heat pump in England and Wales. You do not apply yourself and the grant never reaches your bank account: your installer claims it and deducts it from your bill. Here is what the government says you can get, who qualifies, and the steps in order, as of December 2026.",
+  "cardText": "What the Boiler Upgrade Scheme pays, who qualifies in England and Wales, and how to apply through an installer.",
+  "image": {
+    "src": "https://images.unsplash.com/photo-1776860150305-108ed577d7d4",
+    "alt": "An outdoor air source heat pump unit next to a brick building",
+    "credit": "alpha innotec",
+    "creditUrl": "https://unsplash.com/@alpha_innotec"
+  },
+  "keywords": [
+    "boiler upgrade scheme",
+    "boiler upgrade scheme 2026",
+    "heat pump grant",
+    "heat pump grant uk",
+    "bus grant £7,500",
+    "boiler upgrade scheme eligibility",
+    "how to apply boiler upgrade scheme",
+    "air source heat pump grant",
+    "ground source heat pump grant",
+    "extra £1,500 oil lpg heat pump",
+    "heat pump grant england and wales"
+  ],
+  "sections": [
+    {
+      "h2": "How much is the Boiler Upgrade Scheme grant?",
+      "html": "<p>According to GOV.UK, the grant depends on the technology you choose:</p><ul><li><strong>Air source heat pump:</strong> £7,500</li><li><strong>Ground source heat pump</strong> (including water source and shared ground loop systems): £7,500</li><li><strong>Biomass boiler:</strong> £5,000</li><li><strong>Air-to-air heat pump:</strong> £2,500</li></ul><p>There is also an <strong>extra £1,500</strong> for an air source or ground source heat pump, but only if the property is heated by oil or LPG and has no mains gas connection. GOV.UK says you can get that supplement <strong>until March 2027</strong>, so check the current figures before you commit. The amount comes off what you pay, so it is a discount rather than cash in hand.</p>"
+    },
+    {
+      "h2": "Who is eligible for the heat pump grant?",
+      "html": "<p>GOV.UK sets these rules (as of December 2026):</p><ul><li>You must <strong>own the property</strong>. That includes homes you rent out, second homes and buildings used for a business.</li><li>You must be <strong>replacing a fossil fuel system</strong>: oil, gas, electric or LPG.</li><li>The scheme covers <strong>England and Wales</strong>. Scotland has its own interest-free loan or grant, and the Northern Ireland scheme is closed.</li><li>Biomass boilers need an off-gas-grid, rural property and an emissions certificate for the boiler, and are not available for self-build homes.</li></ul><p>Previous funding for energy efficiency, such as insulation, does not stop you applying. Previous government funding for a heat pump or biomass boiler does.</p>"
+    },
+    {
+      "h2": "Who can't get the grant?",
+      "html": "<p>GOV.UK says most <strong>new build</strong> properties and <strong>social housing</strong> are not eligible, and neither are properties that already received government funding for a heat pump or biomass boiler. A new build the developer is still building is out. If you buy a finished new build that came with a fossil fuel boiler, you may be eligible for a heat pump grant.</p><p>Self-build homes can qualify if you or the original owner built it, or paid someone to build it, and it has never been owned by a business or organisation. You may need to prove this with documents such as title deeds.</p><p>If you are not sure, an MCS-certified installer will check this for you before you accept a quote. For other help with costs, see our <a href=\"/energy-grants/\">energy grants guide</a>.</p>"
+    },
+    {
+      "h2": "How to apply for the Boiler Upgrade Scheme",
+      "html": "<p>You do not fill in the application. GOV.UK sets out the steps:</p><ol><li><strong>Get quotes</strong> from MCS-certified installers.</li><li>The installer <strong>confirms your eligibility</strong>.</li><li>You <strong>accept a quote</strong>. The installer then applies on your behalf on the Ofgem website.</li><li>The grant value is <strong>taken off the amount you pay</strong> and shown on your quotation and invoice.</li></ol><p>Ofgem may then contact you to confirm the installer is acting for you, and may phone or visit to check the installation. MCS may also carry out its own checks. The heat pump must be installed and commissioned within <strong>120 days</strong> of the grant application or it will not be eligible, so ask any installer about their timetable up front.</p>"
+    },
+    {
+      "h2": "Is a heat pump worth it with the grant? What to check",
+      "html": "<p>The grant only covers part of the job, so compare the full installed price on each quote, and ask what the quote includes (for example new radiators or a hot water cylinder) rather than assuming. Get at least two or three quotes and check that the grant is shown as a separate line.</p><p>Running costs depend on your tariff, because a heat pump runs on electricity. Our guide to <a href=\"/heat-pumps/\">heat pumps</a> covers how they work, and <a href=\"/smart-meters-and-ev-tariffs/\">smart meters and EV tariffs</a> explains time-of-use tariffs that some heat pump owners look at. Do not rely on an installer's savings claim without seeing how it was calculated, and treat any figure as an estimate.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do I get the Boiler Upgrade Scheme money as cash?",
+      "a": "No. GOV.UK says the value of the grant is taken off the amount you pay for the installation, and it appears on your quotation and invoice."
+    },
+    {
+      "q": "Can I apply for the Boiler Upgrade Scheme myself?",
+      "a": "No. Your MCS-certified installer applies on your behalf on the Ofgem website once you accept their quote."
+    },
+    {
+      "q": "Is the Boiler Upgrade Scheme available in Scotland?",
+      "a": "No. It is open to people in England and Wales. Scotland has a separate interest-free loan or grant, and the Northern Ireland scheme is closed."
+    },
+    {
+      "q": "Can landlords get the heat pump grant?",
+      "a": "Yes, if they own the property. GOV.UK says ownership can include rental properties, second homes and business buildings, but social housing is not eligible."
+    }
+  ],
+  "sources": [
+    {
+      "title": "GOV.UK: Apply for the Boiler Upgrade Scheme",
+      "url": "https://www.gov.uk/apply-boiler-upgrade-scheme"
+    },
+    {
+      "title": "GOV.UK: What you can get",
+      "url": "https://www.gov.uk/apply-boiler-upgrade-scheme/what-you-can-get"
+    },
+    {
+      "title": "GOV.UK: Check if you're eligible",
+      "url": "https://www.gov.uk/apply-boiler-upgrade-scheme/check-if-youre-eligible"
+    },
+    {
+      "title": "GOV.UK: How to apply",
+      "url": "https://www.gov.uk/apply-boiler-upgrade-scheme/how-to-apply"
+    }
+  ],
+  "related": [
+    "heat-pumps",
+    "energy-grants",
+    "blog/cant-pay-energy-bills-what-to-do"
+  ]
+}
