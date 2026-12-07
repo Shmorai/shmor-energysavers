@@ -1,0 +1,89 @@
+{
+  "updated": "2026-12-07",
+  "type": "post",
+  "slug": "blog/lower-boiler-flow-temperature",
+  "date": "2026-12-07",
+  "eyebrow": "Save energy",
+  "title": "Boiler Flow Temperature: Turn It Down to Save Gas",
+  "description": "How to lower your combi boiler flow temperature to around 60°C: what it is, how much gas it can save, how to adjust it and who should not change it.",
+  "h1": "Boiler flow temperature: how turning it down to about 60°C can cut your gas use",
+  "intro": "Your boiler may be heating water to far hotter than your home needs. The 'flow temperature' is a setting you can often change in a minute, for free, and research from the innovation charity Nesta suggests that lowering it can trim gas use. Here is what it means, how to check yours and when to leave it alone.",
+  "cardText": "A free, one-minute boiler tweak: what flow temperature is, the typical saving and who should not change it.",
+  "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Adjusting_the_temperature_on_a_thermostat_in_a_home_setting.jpg/1920px-Adjusting_the_temperature_on_a_thermostat_in_a_home_setting.jpg",
+    "alt": "A hand turning the dial of a wall thermostat in a home",
+    "credit": "Shixart1985 / CC BY 2.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Adjusting_the_temperature_on_a_thermostat_in_a_home_setting.jpg"
+  },
+  "keywords": [
+    "boiler flow temperature",
+    "lower boiler flow temperature",
+    "combi boiler flow temperature 60",
+    "what temperature should my boiler be set at",
+    "how to turn down boiler temperature",
+    "save gas boiler setting",
+    "boiler condensing mode",
+    "reduce heating bill uk",
+    "combi boiler heating dial",
+    "boiler settings to save money"
+  ],
+  "sections": [
+    {
+      "h2": "What is boiler flow temperature?",
+      "html": "<p>The flow temperature is how hot your boiler heats the water that travels round your radiators. On many gas combi boilers it is set high at installation, commonly around 75–80°C, though it varies by boiler and installer. It is <strong>not</strong> the same as your room thermostat, which tells the boiler when to switch on and off, and it is separate from your hot tap water temperature.</p><p>Smart Energy GB, which publishes Nesta’s guidance, says the heating control on a combi usually carries a radiator symbol and can be a dial, a digital display or buttons (as of December 2026).</p>"
+    },
+    {
+      "h2": "Why does a lower setting save gas?",
+      "html": "<p>Most modern gas boilers are <strong>condensing</strong> boilers. They reclaim heat from the exhaust gases, but only when the water returning to the boiler is cool enough, which is more likely when the flow temperature is lower. Nesta’s research reports that lowering a combi boiler’s flow temperature from 80°C to 60°C could cut total household gas use by roughly 8–9%.</p><p>That is a research finding rather than a guarantee for your home. Your saving depends on your boiler, your radiators, your insulation and your habits. For the money side, see how a typical bill is built in our <a href=\"/blog/how-standing-charges-work/\">standing charges explainer</a>: the unit rate you pay per kWh is the part a lower flow temperature helps you use less of.</p>"
+    },
+    {
+      "h2": "How to turn your flow temperature down",
+      "html": "<p>Smart Energy GB’s steps for a combi boiler are straightforward:</p><ol><li><strong>Photograph the current settings</strong> first, so you can put them back.</li><li>Find the <strong>radiator symbol</strong>, which marks the central heating control (not the tap symbol, which controls hot water).</li><li>On a <strong>dial</strong>, turning it to roughly the 12 o’clock position is usually about 60°C. On a <strong>digital display</strong>, adjust to around 60°C and check whether it applies straight away or the next time the heating runs. On <strong>buttons</strong>, press the heating button and use plus and minus.</li><li>Leave your timer or programmer alone.</li></ol><p>If your boiler manual is unclear, or you cannot tell what kind of boiler you have, ask a Gas Safe registered engineer rather than guessing.</p>"
+    },
+    {
+      "h2": "Who should not change it?",
+      "html": "<ul><li><strong>Homes with a system boiler and hot water cylinder.</strong> The guidance is for gas combi boilers. Cylinders have their own temperature requirements for hygiene, so do not apply this advice to them.</li><li><strong>If it is already at or below about 60°C.</strong> Smart Energy GB advises not changing it.</li><li><strong>Heat pumps and electric heating.</strong> Different rules apply: see our <a href=\"/heat-pumps/\">heat pump guide</a>.</li><li><strong>Anyone who needs a warm home quickly.</strong> Radiators will feel cooler to the touch and rooms can take longer to warm up, which matters for older people, babies or anyone with a health condition. If the house will not get warm enough, put the setting back up a little.</li></ul>"
+    },
+    {
+      "h2": "What else to try alongside it",
+      "html": "<p>Flow temperature works best as one step among several. Check your <a href=\"/energy-saving-tips/\">energy saving tips</a>, take regular meter readings (our guide to <a href=\"/blog/how-to-read-gas-electricity-meter/\">reading your gas and electricity meter</a> shows how) so you can see whether the change makes a difference, and see whether you qualify for help on the <a href=\"/energy-grants/\">energy grants page</a>. If bills are already a struggle, read <a href=\"/blog/cant-pay-energy-bills-what-to-do/\">what to do if you can’t pay your energy bill</a>.</p><p>Give a new setting a week or two, adjusting in small steps. If you see no benefit or the home is uncomfortable, going back costs nothing.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What temperature should my combi boiler be set at?",
+      "a": "Nesta’s guidance, published by Smart Energy GB, suggests a heating flow temperature of about 60°C for a gas combi boiler instead of the 75–80°C many are set to, unless yours is already lower. Check your manual or ask a Gas Safe engineer if unsure."
+    },
+    {
+      "q": "Will it make my hot water colder?",
+      "a": "No. The heating flow temperature controls the water sent to radiators. Hot tap water has its own control, marked with a tap symbol, which you should leave as it is."
+    },
+    {
+      "q": "How much gas can I save by lowering the flow temperature?",
+      "a": "Nesta’s research found about 8–9% of total household gas use when moving a combi from 80°C to 60°C. Your own result will vary with your boiler and home."
+    },
+    {
+      "q": "Is it safe to adjust the flow temperature myself?",
+      "a": "On a gas combi boiler it is a user-accessible setting and Smart Energy GB gives steps for it, but never open the boiler casing. If the controls are unclear, ask a Gas Safe registered engineer."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Smart Energy GB: Boiler flow temperature",
+      "url": "https://www.smartenergygb.org/smart-living/smart-energy-tips/boiler-flow-temperature"
+    },
+    {
+      "title": "Nesta: The impact of boiler optimisation on gas consumption and household comfort",
+      "url": "https://www.nesta.org.uk/report/the-impact-of-boiler-optimisation-on-gas-consumption-and-household-comfort"
+    },
+    {
+      "title": "Gas Safe Register: find an engineer",
+      "url": "https://www.gassaferegister.co.uk/"
+    }
+  ],
+  "related": [
+    "energy-saving-tips",
+    "blog/how-to-read-gas-electricity-meter",
+    "energy-grants"
+  ]
+}
