@@ -1,0 +1,89 @@
+{
+  "updated": "2026-12-09",
+  "type": "post",
+  "slug": "blog/household-energy-payment-100-2027",
+  "date": "2026-12-09",
+  "eyebrow": "Energy bill help",
+  "title": "£100 Household Energy Payment 2027: Who Gets It?",
+  "description": "The £100 Household Energy Payment from January 2027: who is eligible in council tax bands A to D, how it is paid and what to do if you miss out.",
+  "h1": "The £100 Household Energy Payment: who gets it, when it is paid and how to claim",
+  "intro": "The Autumn Budget 2026 announced a £100 payment towards energy bills for households in England. Payments start in January 2027, and whether you need to do anything depends on how you pay your council tax. Here is what the government has confirmed so far, what it has not, and where to look if you do not qualify.",
+  "cardText": "Who qualifies for the £100 energy payment, when it arrives and what to do if you pay council tax by cheque or card.",
+  "image": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Terraced_houses%2C_Molesworth_Street%2C_Wadebridge%2C_Cornwall_-_August_2026_%281%29.jpg/1920px-Terraced_houses%2C_Molesworth_Street%2C_Wadebridge%2C_Cornwall_-_August_2026_%281%29.jpg",
+    "alt": "A row of terraced houses on a street in Wadebridge, Cornwall",
+    "credit": "Mutney / CC BY 4.0",
+    "creditUrl": "https://commons.wikimedia.org/wiki/File:Terraced_houses,_Molesworth_Street,_Wadebridge,_Cornwall_-_August_2026_(1).jpg"
+  },
+  "keywords": [
+    "household energy payment",
+    "£100 energy payment",
+    "£100 energy bill help 2027",
+    "who gets the £100 energy payment",
+    "council tax band a to d energy rebate",
+    "energy bill rebate january 2027",
+    "autumn budget 2026 energy bills",
+    "do i need to apply for energy payment",
+    "energy bill support 2027 uk",
+    "energy payment direct debit council tax"
+  ],
+  "sections": [
+    {
+      "h2": "What is the Household Energy Payment?",
+      "html": "<p>It is a one-off <strong>£100 payment</strong> for households in <strong>Council Tax bands A to D in England</strong>, announced in the Autumn Budget on 28 October 2026. The government says up to 20 million households could be eligible, and that payments will be made <strong>from January 2027</strong> (as of December 2026).</p><p>It sits alongside other measures announced at the same time, including the extension of the 0% VAT rate on household electricity to July 2027. For the wider picture, see our <a href=\"/energy-bill-changes/\">key dates and changes page</a>.</p>"
+    },
+    {
+      "h2": "Who is eligible for the £100 energy payment?",
+      "html": "<p>According to the government, you need to be liable for Council Tax on a property in bands A to D that is your <strong>main home</strong>. That includes most households that are exempt from Council Tax, although the full criteria are due to be published later.</p><ul><li><strong>Not eligible:</strong> second homes and empty properties.</li><li><strong>Not eligible:</strong> households where the person named on the account is not the one responsible for paying Council Tax.</li><li><strong>Scotland, Wales and Northern Ireland:</strong> the scheme applies only in England. The other nations receive extra funding and decide for themselves how to use it.</li></ul><p>Not sure of your band? Check it on GOV.UK's Council Tax band service rather than guessing from the size of your home.</p>"
+    },
+    {
+      "h2": "Do I need to apply?",
+      "html": "<p>It depends on how you pay Council Tax:</p><ul><li><strong>You pay by Direct Debit and are in bands A to D:</strong> no action needed. The money is paid into your bank account.</li><li><strong>You pay another way</strong> (for example by card, cheque or cash): your council will invite you to apply.</li></ul><p><strong>Beware of scams.</strong> The government says only your council will contact you about claiming. If a text, email or call asks for bank details or sends a link, do not use it; contact your council using the number or website you already know. Our guide to the <a href=\"/blog/cant-pay-energy-bills-what-to-do/\">options if you cannot pay your energy bill</a> covers genuine places to get help.</p>"
+    },
+    {
+      "h2": "What if I am in band E or above, or on a low income?",
+      "html": "<p>Two other routes may help:</p><ul><li><strong>Council discretionary funds.</strong> An extra £100 million goes to councils to support households outside bands A to D. Each council sets its own rules and will publish how to apply once local arrangements are in place.</li><li><strong>Warm Home Discount.</strong> Households on means-tested benefits may qualify for the £150 discount: read <a href=\"/blog/warm-home-discount-2026-27/\">who gets the Warm Home Discount in 2026/27</a>.</li></ul><p>Browse the other schemes on our <a href=\"/energy-grants/\">energy grants and help page</a>, including help with insulation and heating upgrades.</p>"
+    },
+    {
+      "h2": "Other changes announced alongside it",
+      "html": "<p>The same government announcement also covers two items worth watching:</p><ul><li><strong>Gas standing charges.</strong> The government has asked Ofgem to remove standing charges from household gas bills as early as 2027. The costs would move into the unit rate, so low-usage households are likely to pay less and bills would depend more on how much gas you use. Details for high gas users have not been published. Our <a href=\"/blog/how-standing-charges-work/\">standing charges explainer</a> shows how they work today.</li><li><strong>Debt Relief Scheme.</strong> One-off relief for eligible vulnerable households with energy debt built up since the 2022–24 crisis, if they re-engage with their supplier. Ofgem will consult on the final design.</li></ul><p>These are announcements, not finished rules, so check the GOV.UK page and Ofgem for updates before you plan around them.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "When will the £100 Household Energy Payment be paid?",
+      "a": "The government says payments will be made from January 2027. It has not given a single payment date, and your council handles delivery, so timing may vary."
+    },
+    {
+      "q": "Is the £100 energy payment paid to my energy supplier?",
+      "a": "For Direct Debit payers in bands A to D, GOV.UK says the rebate is paid into your bank account. It is not described as a credit on your energy bill."
+    },
+    {
+      "q": "I rent and my landlord pays Council Tax. Do I qualify?",
+      "a": "The eligibility rules say the person named on the account must be responsible for paying Council Tax. Full criteria are still to be published, so check with your council once they are."
+    },
+    {
+      "q": "Does the payment apply in Scotland, Wales or Northern Ireland?",
+      "a": "No, the Household Energy Payment is for England. Scotland, Wales and Northern Ireland receive extra funding and their governments decide how to use it."
+    }
+  ],
+  "sources": [
+    {
+      "title": "GOV.UK: What the Autumn Budget 2026 means for your energy bills",
+      "url": "https://www.gov.uk/government/news/what-the-autumn-budget-2026-means-for-your-energy-bills"
+    },
+    {
+      "title": "GOV.UK: Check your Council Tax band",
+      "url": "https://www.gov.uk/council-tax-bands"
+    },
+    {
+      "title": "Ofgem: Energy price cap and support",
+      "url": "https://www.ofgem.gov.uk/energy-advice-households"
+    }
+  ],
+  "related": [
+    "energy-bill-changes",
+    "energy-grants",
+    "blog/autumn-budget-2026-energy"
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-10-15",
+  "updated": "2026-12-09",
   "slug": "energy-bill-changes",
   "nav": "What’s changing",
   "navOrder": 8,
@@ -32,8 +32,8 @@
       "items": [
         {
           "icon": "calendar",
-          "title": "28 Oct 2026: Autumn Budget",
-          "text": "Reports suggest extra bill support for lower-income households and a look at levies. <a href=\"/blog/autumn-budget-2026-energy/\">What to watch</a>."
+          "title": "28 Oct 2026: Autumn Budget (confirmed)",
+          "text": "Delivered: £100 Household Energy Payment (England, bands A to D) from January 2027 and the electricity VAT cut extended to July 2027. <a href=\"/blog/household-energy-payment-100-2027/\">Who gets the £100</a>."
         },
         {
           "icon": "zap",
@@ -65,12 +65,12 @@
   ],
   "sections": [
     {
-      "h2": "Autumn Budget, 28 October 2026",
-      "html": "<p>The Chancellor delivers the Autumn Budget on Wednesday 28 October 2026. Pre-Budget reports suggest the Treasury is considering extra help for households on benefits and has been under pressure to cut levies on bills, but nothing is confirmed until the statement. We’ll update this page on the day.</p><p>Already in place from the last Budget: from April 2026 the government moved most of the cost of the Renewables Obligation off household bills and into general taxation for three years, and ended new ECO funding. Ofgem’s April 2026 cap fell 7% partly as a result.</p><p class=\"source-note\">Sources: <a href=\"https://www.which.co.uk/news/article/autumn-budget-2026-when-is-it-and-what-will-it-contain-aQqC47O24jnl\" rel=\"nofollow noopener\" target=\"_blank\">Which?: Autumn Budget 2026</a>.</p>"
+      "h2": "Autumn Budget, 28 October 2026: what was announced",
+      "html": "<p>The government’s energy bill measures from the 28 October 2026 Budget (as of December 2026) are: a <strong>£100 Household Energy Payment</strong> for households in Council Tax bands A to D in England, paid from January 2027 (<a href=\"/blog/household-energy-payment-100-2027/\">who qualifies and how it is paid</a>); an extra £100 million for councils to help households outside those bands; the 0% electricity VAT rate extended to July 2027; a request to Ofgem to remove standing charges from household gas bills as early as 2027; and one-off Debt Relief Scheme write-offs for eligible vulnerable households, with Ofgem to consult on the design.</p><p>Already in place from the last Budget: from April 2026 the government moved most of the cost of the Renewables Obligation off household bills and into general taxation for three years, and ended new ECO funding. Ofgem’s April 2026 cap fell 7% partly as a result.</p><p class=\"source-note\">Sources: <a href=\"https://www.gov.uk/government/news/what-the-autumn-budget-2026-means-for-your-energy-bills\" rel=\"nofollow noopener\" target=\"_blank\">GOV.UK: What the Autumn Budget 2026 means for your energy bills</a>.</p>"
     },
     {
-      "h2": "VAT on electricity: 0% until 31 March 2027",
-      "html": "<p>From 1 October 2026 to 31 March 2027, household electricity in Great Britain has a temporary 0% VAT rate instead of 5%. It applies automatically, including to fixed tariffs. Gas and other domestic fuels stay at 5%, and the cut doesn’t apply in Northern Ireland. The government estimates it saves a typical household around £45 a year. Read <a href=\"/blog/electricity-vat-cut-explained/\">our VAT cut explainer</a>.</p><p class=\"source-note\">Sources: <a href=\"https://www.gov.uk/government/publications/revenue-and-customs-brief-10-2026-temporary-zero-rate-of-vat-for-domestic-electricity-in-great-britain/temporary-zero-rate-of-vat-for-domestic-electricity-in-great-britain\" rel=\"nofollow noopener\" target=\"_blank\">HMRC Revenue and Customs Brief 10 (2026)</a>.</p>"
+      "h2": "VAT on electricity: 0% until July 2027",
+      "html": "<p>From 1 October 2026, household electricity in Great Britain has a temporary 0% VAT rate instead of 5%. It was due to end on 31 March 2027, but the Autumn Budget extended it until July 2027, according to GOV.UK; older bills and supplier pages may still show the March date. It applies automatically, including to fixed tariffs. Gas and other domestic fuels stay at 5%, and the cut doesn’t apply in Northern Ireland. The government estimates it saves a typical household around £45 a year. Read <a href=\"/blog/electricity-vat-cut-explained/\">our VAT cut explainer</a>.</p><p class=\"source-note\">Sources: <a href=\"https://www.gov.uk/government/publications/revenue-and-customs-brief-10-2026-temporary-zero-rate-of-vat-for-domestic-electricity-in-great-britain/temporary-zero-rate-of-vat-for-domestic-electricity-in-great-britain\" rel=\"nofollow noopener\" target=\"_blank\">HMRC Revenue and Customs Brief 10 (2026)</a>.</p>"
     },
     {
       "h2": "Price cap: January to March 2027",
@@ -96,11 +96,11 @@
     },
     {
       "q": "When does the electricity VAT cut end?",
-      "a": "The 0% rate is due to end on 31 March 2027, when VAT returns to 5% unless the government extends it."
+      "a": "It was originally due to end on 31 March 2027, but the government extended it until July 2027 in the Autumn Budget. VAT then returns to 5% unless extended again. Check GOV.UK for the exact end date."
     },
     {
       "q": "What energy changes are in the Autumn Budget?",
-      "a": "The Budget is on 28 October 2026. Until then, only reports and speculation exist. We will update this page with confirmed measures."
+      "a": "A £100 Household Energy Payment for England’s Council Tax bands A to D from January 2027, the electricity VAT cut extended to July 2027, a request that Ofgem remove gas standing charges as early as 2027, and a Debt Relief Scheme. See the GOV.UK page for the detail."
     }
   ],
   "related": [
@@ -108,6 +108,6 @@
     "energy-grants",
     "water-bills",
     "compare-energy-deals",
-    "blog/energy-price-cap-january-2027"
+    "blog/household-energy-payment-100-2027"
   ]
 }
