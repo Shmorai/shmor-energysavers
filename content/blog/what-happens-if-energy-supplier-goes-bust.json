@@ -1,0 +1,84 @@
+{
+  "updated": "2026-12-11",
+  "type": "post",
+  "slug": "blog/what-happens-if-energy-supplier-goes-bust",
+  "date": "2026-12-11",
+  "eyebrow": "Energy news",
+  "title": "Energy Supplier Gone Bust? What Happens Next (UK)",
+  "description": "What happens if your energy supplier goes bust in the UK: supply stays on, Ofgem picks a new supplier, your credit is protected and what to do next.",
+  "h1": "What happens if your energy supplier goes bust? A UK guide to the first weeks",
+  "intro": "Seeing the headline “your supplier has stopped trading” is alarming, but the rules are designed so that your lights and heating stay on. Ofgem, the energy regulator, picks a new supplier to take over your account, and household credit is protected. Here is what happens, in order, and the few things worth doing yourself.",
+  "cardText": "Supply stays on and household credit is protected. What Ofgem does, and what to do in the first weeks.",
+  "image": {
+    "src": "https://images.unsplash.com/photo-1610028290816-5d937a395a49",
+    "alt": "An electricity pole silhouetted against a sunset",
+    "credit": "Andrey Metelev",
+    "creditUrl": "https://unsplash.com/@metelevan"
+  },
+  "keywords": [
+    "energy supplier goes bust",
+    "what happens if my energy supplier goes bust",
+    "supplier of last resort",
+    "energy supplier collapse uk",
+    "ofgem supplier of last resort",
+    "energy credit balance supplier bust",
+    "deemed contract energy",
+    "energy supplier ceased trading",
+    "new energy supplier assigned",
+    "smart meter after supplier collapse"
+  ],
+  "sections": [
+    {
+      "h2": "Will my gas and electricity be cut off?",
+      "html": "<p>No. Ofgem is clear that your electricity and gas supply will <strong>not</strong> be cut off if your supplier goes out of business. Prepayment customers can still top up as usual, and Direct Debits usually do not need to be cancelled (Ofgem, as of December 2026).</p><p>Nothing about the physical supply changes: the same network still delivers the same energy. What changes is who bills you.</p>"
+    },
+    {
+      "h2": "Who takes over: the supplier of last resort",
+      "html": "<p>Ofgem chooses a replacement, called the <strong>supplier of last resort</strong> (SoLR), through a bidding process. It says this could take up to 14 days. You are moved automatically onto a tariff with the new supplier, so you do <strong>not</strong> need to switch or sign anything.</p><p>The new supplier will contact you to explain what has happened, how your account and Direct Debit will be handled, and whether you are owed credit or have a debit balance. In rare cases where no suitable supplier can be found, Ofgem can ask for an administrator to run the company until it is rescued, sold or its customers are moved. You still get energy from your current supplier and still pay for it, so you keep your Direct Debit, and Ofgem says you can switch without exit fees.</p>"
+    },
+    {
+      "h2": "Is my credit balance safe?",
+      "html": "<p>For households, yes: Ofgem says credit balances are protected by its rules. Your details pass to the new supplier, who will contact you about a refund. <strong>Businesses are different.</strong> Their credit is not protected in the same way, and Ofgem warns that a business could lose its balance, although it will try to choose a supplier that can cover some or all of it.</p><p>If you are in debt rather than credit, the debt may transfer to the new supplier. They usually get in touch about a payment plan. If money is tight, read our guide on <a href=\"/blog/cant-pay-energy-bills-what-to-do/\">what to do if you can’t pay your energy bill</a>.</p>"
+    },
+    {
+      "h2": "The 6-month deemed contract and the price cap",
+      "html": "<p>Unless you agree something else, you are placed on a <strong>deemed contract</strong> for 6 months, which, where possible, resembles your old deal. After six months the rate returns to its normal level. Two protections matter:</p><ul><li>The <a href=\"/energy-price-cap/\">energy price cap</a> still applies to home energy supply on a deemed contract.</li><li>You can ask for the new supplier’s cheapest tariff, or switch to another supplier, with <strong>no exit fee</strong>. If you were already mid-switch, you move to the supplier you chose.</li></ul><p>Once things settle, it is worth comparing: our guides to <a href=\"/switch-energy-supplier/\">switching energy supplier</a> and <a href=\"/energy-suppliers/\">UK energy suppliers</a> explain how.</p>"
+    },
+    {
+      "h2": "What to do yourself: meter readings and smart meters",
+      "html": "<ul><li><strong>Take a meter reading as soon as possible</strong> and keep a record, so the final bill from your old supplier and the first bill from the new one start and end at the right numbers. Our guide shows <a href=\"/blog/how-to-read-gas-electricity-meter/\">how to read your gas and electricity meter</a>. If you cannot read it yourself, ask someone you trust.</li><li><strong>Expect to lose online access</strong> to your old account, so save bills or statements you may need.</li><li><strong>Smart meters</strong> may stop working in smart mode, which means you might need to send manual readings to the new supplier. Smart mode can return if you change tariff or supplier. See our <a href=\"/smart-meters-and-ev-tariffs/\">smart meter guide</a>.</li><li><strong>Prepayment customers</strong> will be told by the new supplier how to get new keys, cards or tokens.</li></ul><p>Open complaints can be raised with the new supplier, who will review them; if you have an open Energy Ombudsman case, it will contact you about next steps. Our guide to <a href=\"/blog/how-to-complain-energy-supplier/\">complaining to your energy supplier</a> covers the process.</p>"
+    },
+    {
+      "h2": "Where to get help",
+      "html": "<p>Citizens Advice runs a helpline on 0808 223 1133 for England and Wales, and Energy Advice Scotland on 0808 196 8660 (Ofgem, as of December 2026). Be wary of unexpected calls or messages claiming to be your “new supplier” asking for bank details: check any contact against your old supplier’s official announcement or Ofgem’s page first.</p>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do I need to switch supplier if mine goes bust?",
+      "a": "No. Ofgem moves you automatically to a replacement supplier, the supplier of last resort, which can take up to 14 days. You can later choose a different supplier without an exit fee."
+    },
+    {
+      "q": "Will I lose the money I had in credit?",
+      "a": "Households are protected: Ofgem’s rules cover credit balances and the new supplier will contact you about a refund. Business credit is not protected in the same way, so businesses could lose their balance."
+    },
+    {
+      "q": "Does the price cap still apply on the new deal?",
+      "a": "Yes. Ofgem says the energy price cap still applies to home energy supply on a deemed contract, the 6-month arrangement you are placed on unless you agree otherwise."
+    },
+    {
+      "q": "Should I cancel my Direct Debit?",
+      "a": "Usually not. Ofgem says Direct Debits generally do not need to be cancelled, and under an administrator you keep paying for the energy you use. The new supplier will explain how your payments will be handled."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ofgem: What happens if your energy supplier goes out of business",
+      "url": "https://www.ofgem.gov.uk/your-energy-supply/problems-your-energy-supply/what-happens-if-your-energy-supplier-goes-out-business"
+    }
+  ],
+  "related": [
+    "switch-energy-supplier",
+    "blog/how-to-complain-energy-supplier"
+  ]
+}
