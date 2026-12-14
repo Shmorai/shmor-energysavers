@@ -1,0 +1,88 @@
+{
+  "updated": "2026-12-14",
+  "type": "post",
+  "slug": "blog/energy-back-bill-12-month-rule",
+  "date": "2026-12-14",
+  "eyebrow": "Your rights",
+  "title": "Energy Back Bill: The 12-Month Rule Explained",
+  "description": "Got an energy back bill from your supplier? Learn Ofgem's 12-month back billing rule, when you must still pay, and exactly what to do next in the UK.",
+  "h1": "Energy back bill: when your supplier can and cannot charge you for past usage",
+  "intro": "A letter arrives asking for hundreds of pounds for gas or electricity you used months or even years ago. It is a shock, but it is not always a bill you must pay in full. Ofgem's back billing rules limit how far back suppliers can go in many cases. Here is how the 12-month rule works, the exceptions and what to do step by step.",
+  "cardText": "Ofgem's 12-month back billing rule: when you do not have to pay, when you do, and how to challenge a back bill.",
+  "image": {
+    "src": "https://images.unsplash.com/photo-1604177420682-0c840feb01de",
+    "alt": "A black and white electricity meter",
+    "credit": "Jon Moore",
+    "creditUrl": "https://unsplash.com/@thejmoore"
+  },
+  "keywords": [
+    "energy back bill",
+    "back billing energy rules",
+    "12 month rule energy bill",
+    "back bill from energy supplier",
+    "ofgem back billing",
+    "can energy company charge me for past usage",
+    "energy supplier wrong bill",
+    "backdated energy bill uk",
+    "direct debit too low back bill",
+    "energy underbilled what to do"
+  ],
+  "sections": [
+    {
+      "h2": "What is an energy back bill?",
+      "html": "<p>Ofgem, the energy regulator, explains that your electricity or gas supplier will ask you to pay a back bill when it has not accurately charged you for energy you have already used. That might happen because of a billing mistake or a problem with your meter. For example, a meter that was recording too little, or estimated bills that were never corrected.</p><p>A back bill is different from a normal catch-up payment after a cold winter. It is a charge for a past period that was not billed correctly in the first place. If you are not sure how your regular charges are made up, our <a href=\"/blog/how-standing-charges-work/\">standing charges explainer</a> shows what is on a typical bill.</p>"
+    },
+    {
+      "h2": "The 12-month back billing rule",
+      "html": "<p>Under Ofgem's back billing rules, you <strong>do not have to pay for energy you used more than 12 months ago</strong> if any of these apply:</p><ul><li>you have not had an accurate bill for that energy before;</li><li>you were not told what you needed to pay through a statement of account; or</li><li>your Direct Debit amount was previously set too low to cover what you needed to pay.</li></ul><p>Ofgem says the rules apply to households and microbusinesses (as of December 2026). In plain terms, if the mistake was your supplier's, it generally cannot reach back more than a year for the money. The most recent 12 months can still be billed if the charges are accurate.</p>"
+    },
+    {
+      "h2": "When you do have to pay older charges",
+      "html": "<p>The protection does not apply if you have <strong>acted unreasonably</strong>. Ofgem gives these examples:</p><ul><li>stopping your supplier from billing you accurately, including by blocking access to your meter;</li><li>ignoring requests for payment from your supplier; or</li><li>stealing electricity or gas.</li></ul><p>You also still need to pay any accurate bill your supplier sends, including the part of a back bill that falls within the last 12 months. The rule limits the period a back bill can cover. It does not wipe out what you genuinely used recently.</p>"
+    },
+    {
+      "h2": "What to do if you get a back bill",
+      "html": "<ol><li><strong>Do not ignore it.</strong> Ofgem says to contact your supplier right away if you think it has not followed the rules, or if you will struggle to pay.</li><li><strong>Work out the period.</strong> Check which dates the bill covers and whether any part is older than 12 months.</li><li><strong>Gather evidence.</strong> Old bills, statements, meter readings and any dated photos of your meter help you show what you were told and when.</li><li><strong>Contact the supplier in writing</strong> and ask it to confirm the dates, the readings used and why the charge was not billed earlier. Ask for the older-than-12-months portion to be removed if it falls under the rules.</li><li><strong>Ask for a refund</strong> if you have already paid money that should not have been taken. Ofgem says suppliers will refund money taken in error.</li></ol><p>Keep paying your normal ongoing bills while you sort this out, and tell the supplier clearly which part you dispute.</p>"
+    },
+    {
+      "h2": "If you cannot afford the back bill",
+      "html": "<p>Even a correct back bill does not have to be paid in one lump if that is unaffordable. Tell your supplier early and ask for a payment plan. Our guide to <a href=\"/blog/cant-pay-energy-bills-what-to-do/\">what to do if you cannot pay your energy bill</a> covers the support suppliers should offer, and our <a href=\"/energy-grants/\">energy grants page</a> lists schemes that may help with costs.</p><p>If your supplier keeps asking for money for a period covered by the back billing rules, you can complain. Our step-by-step guide to <a href=\"/blog/how-to-complain-energy-supplier/\">complaining to your energy supplier</a> explains the eight-week process and the free Energy Ombudsman.</p>"
+    },
+    {
+      "h2": "How to avoid a back bill in future",
+      "html": "<ul><li><strong>Send regular meter readings</strong> so bills are based on real use, not estimates. See how in <a href=\"/blog/how-to-read-gas-electricity-meter/\">how to read your gas and electricity meter</a>.</li><li><strong>Check your Direct Debit</strong> against your actual usage every few months and ask for a review if the balance is building up.</li><li><strong>Consider a smart meter</strong>, which can send readings automatically. Read about the pros and cons on our <a href=\"/smart-meters-and-ev-tariffs/\">smart meters page</a>.</li><li><strong>Keep your bills and statements</strong> for at least a couple of years so you can show what you were charged.</li></ul>"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can an energy company charge me for usage from two years ago?",
+      "a": "Not normally if the mistake was theirs. Ofgem's rules say you do not have to pay for energy used more than 12 months ago if you have not had an accurate bill, a statement of account or your Direct Debit was set too low. The exception is if you acted unreasonably, for example by blocking meter access."
+    },
+    {
+      "q": "Does the 12-month rule apply to business customers?",
+      "a": "Ofgem says the back billing rules apply to households and microbusinesses. Larger businesses may be covered by their contract terms, so check your contract."
+    },
+    {
+      "q": "What if my Direct Debit was too low for years?",
+      "a": "Ofgem lists a Direct Debit previously set too low to cover what you needed to pay as one reason you do not have to pay for energy used more than 12 months ago. The recent 12 months can still be charged, so ask for a payment plan if needed."
+    },
+    {
+      "q": "Who do I complain to if my supplier ignores the rules?",
+      "a": "Contact your supplier first and complain in writing. Ofgem says you can complain if it keeps asking for payment for a period covered by the rules, and you can later take it to the Energy Ombudsman for free."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ofgem: What to do if you get a back bill",
+      "url": "https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/what-do-if-you-get-back-bill"
+    },
+    {
+      "title": "Ofgem: Complain about your energy supplier",
+      "url": "https://www.ofgem.gov.uk/complaints"
+    },
+    {
+      "title": "Energy Ombudsman",
+      "url": "https://www.ombudsman-services.org/sectors/energy"
+    }
+  ]
+}

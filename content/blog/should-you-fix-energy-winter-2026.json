@@ -1,5 +1,5 @@
 {
-  "updated": "2026-10-15",
+  "updated": "2026-12-14",
   "type": "post",
   "slug": "blog/should-you-fix-energy-winter-2026",
   "date": "2026-10-12",
@@ -25,6 +25,10 @@
     {
       "title": "Ofgem: energy price cap will rise by 4% from October 2026",
       "url": "https://www.ofgem.gov.uk/press-release/energy-price-cap-will-rise-4-october-2026"
+    },
+    {
+      "title": "Ofgem: Energy price cap and standing charges explained",
+      "url": "https://www.ofgem.gov.uk/information-consumers/energy-advice-households/energy-price-cap-explained"
     }
   ],
   "sections": [
@@ -39,11 +43,29 @@
     {
       "h2": "A simple rule of thumb",
       "html": "<p class=\"callout\">A fix at or below today’s cap, with low or no exit fees, has little downside. A fix well above the cap is a bet on rising prices. Run the numbers with your own kWh using our <a href=\"/compare-energy-deals/\">deal checklist</a>.</p>"
+    },
+    {
+      "h2": "What the price cap does and does not protect",
+      "html": "<p>Ofgem explains that the price cap protects people on tariffs where the unit rate can rise and fall with the energy market, known as standard variable tariffs. You are <strong>not</strong> protected by the cap on a fixed tariff, a business energy contract, or if you get heat from a heat network or use heating oil. The cap also limits the unit rate and standing charge, not your total bill: the more energy you use, the more you pay.</p><p>That matters when you compare a fix with the variable rate. A fixed deal is judged against the cap in force on the day you sign, and it stays put even if the cap later falls. Check the latest figures on our <a href=\"/energy-price-cap/\">price cap page</a>, and see our <a href=\"/blog/energy-price-cap-january-2027/\">January 2027 cap guide</a> for what changes next. This post was written in October 2026, before that announcement, so use those pages for current numbers.</p>"
     }
   ],
   "related": [
     "compare-energy-deals",
     "energy-price-cap",
     "energy-tariffs"
+  ],
+  "faqs": [
+    {
+      "q": "Does the energy price cap apply if I am on a fixed tariff?",
+      "a": "No. Ofgem says you are not protected by the price cap if you have agreed a fixed tariff with your supplier. The cap applies to variable tariffs where the unit rate can change with the market."
+    },
+    {
+      "q": "Does the price cap limit my total energy bill?",
+      "a": "No. Ofgem says the cap is the maximum a supplier can charge for a unit of energy and the standing charge together. It does not limit the cost of your total bill, so using more energy still costs more."
+    },
+    {
+      "q": "Why does the price cap differ depending on where I live?",
+      "a": "Ofgem says the level of the cap and the standing charge can vary by where you live, how you pay (Direct Debit, standard credit or prepayment meter), the fuel type and the type of meter you have. Ofgem publishes the unit rates for each region on its price cap page."
+    }
   ]
 }
